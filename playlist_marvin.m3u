@@ -1,0 +1,24 @@
+#EXTM3U
+#EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_12r2"
+#EXTINF:-1,America TV
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RBz57WPcGNCqESYzNiyLTmg/m3u8
+#EXTINF:-1,ESPN
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RJNbYgbu6_Wj6llJVG58BmM/m3u8
+#EXTINF:-1,ESPN Premium
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RAsWr_B-XoSvSQVYFWGZoJs/m3u8
+#EXTINF:-1,HBO Family
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RHJtkojMKEjA20nsE2PbP_c/m3u8
+#EXTINF:-1,HBO Xtreme
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RKyLHqTwX9rDbiMk_H9jNVo/m3u8
+#EXTINF:-1,L1 MAX
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RHVbnr8APiQKxcdd2GK8aWs/m3u8
+#EXTINF:-1,Latina
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RLMKdtwpv-AiP5B6TOc8AWk/m3u8
+#EXTINF:-1,Panamericana
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RMQVNo9oXuCQS47gsyV5KyU/m3u8
+#EXTINF:-1,TV Peru
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RL3xRg_oKWbgCxQnBB8dSzA/m3u8
+#EXTINF:-1,Willax
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RMHBG4ID_tP0cvrPra0FYfs/m3u8
+#EXTINF:-1,ESPN 2
+http://10.10.11.10:80/play/BJaeiHSKRv1ftZJPsml7RBernAj-dE5-Q-4DcfJCRb4/m3u8
