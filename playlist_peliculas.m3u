@@ -2,3 +2,5 @@
 #EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_12r2"
 #EXTINF:-1,Godzilla y Kong El nuevo imperio (2024)
 http://10.10.11.10:80/play/LxCSbhAAn81Ouc9HP2FBkhOxLEr-WeAVFRhYaIMyYrLXGAcCVfQT1dpicgi6vJKA#.mkv
+#EXTINF:-1 xui-id="14" tvg-name="La Galaxia Corre Peligro (1993)" tvg-logo="http://10.10.11.10:80/images/Qe119QDjBFMoFQrdum5Is9RplPNcGdzB_7PXTasn2PT9fKwjq5GuK8nRK5WkqlYh4_OfYEY73R-Q1YQPt3K7ItsVKepaORxjXF4wih29CELl-BNhMrdMcFxFdX1WcKh5.jpg" group-title="peliculas",La Galaxia Corre Peligro (1993)
+http://10.10.11.10:80/play/LxCSbhAAn81Ouc9HP2FBkivzqj0I77sqJ-xW9TTw6LT3w0K5mQjHYTRIEUX1Ga5N#.mp4
